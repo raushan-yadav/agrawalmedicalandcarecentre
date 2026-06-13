@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मॉडर्न डायग्नोस्टिक सेन्टर एवं अग्रवाल मेडिकल हॉल - गढ़वा, झारखंड</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Baloo+2:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --saffron:#FF6B1A;
+  --deep-green:#1B6B3A;
+  --sky-blue:#1565C0;
+  --gold:#F9A825;
+  --cream:#FFF8F0;
+  --white:#FFFFFF;
+  --dark:#0D1B2A;
+  --red:#C62828;
+  --light-green:#E8F5E9;
+  --light-blue:#E3F2FD;
+  --light-orange:#FFF3E0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Baloo 2',sans-serif;background:#FFF8F0;color:var(--dark);overflow-x:hidden;}
+
+/* ====== ANIMATED HEALTH BG ====== */
+.health-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;background:linear-gradient(135deg,#FFF8F0 0%,#E8F5E9 50%,#E3F2FD 100%);}
+.dna-strand{position:absolute;opacity:0.04;animation:floatUp linear infinite;}
+.dna-strand:nth-child(1){left:5%;animation-duration:18s;animation-delay:0s;}
+.dna-strand:nth-child(2){left:25%;animation-duration:22s;animation-delay:4s;}
+.dna-strand:nth-child(3){left:50%;animation-duration:16s;animation-delay:8s;}
+.dna-strand:nth-child(4){left:75%;animation-duration:20s;animation-delay:2s;}
+.dna-strand:nth-child(5){left:90%;animation-duration:25s;animation-delay:6s;}
+@keyframes floatUp{0%{transform:translateY(110vh) rotate(0deg);}100%{transform:translateY(-10vh) rotate(360deg);}}
+
+.heartbeat-line{position:fixed;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--red),var(--saffron),var(--gold),var(--saffron),var(--red),transparent);background-size:200% 100%;animation:ecgMove 3s linear infinite;z-index:0;opacity:0.3;}
+@keyframes ecgMove{0%{background-position:0% 0;}100%{background-position:200% 0;}}
+
+/* ====== EMERGENCY MARQUEE ====== */
+.emergency-bar{background:linear-gradient(90deg,var(--red),#E53935,var(--red));color:white;padding:9px 0;overflow:hidden;position:relative;z-index:20;}
+.emergency-inner{display:flex;white-space:nowrap;animation:marquee 28s linear infinite;font-size:13px;font-weight:700;letter-spacing:0.5px;font-family:'Tiro Devanagari Hindi',serif;}
+.emergency-inner span{margin:0 30px;}
+@keyframes marquee{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.red-dot{display:inline-block;width:8px;height:8px;background:#FFD700;border-radius:50%;margin-right:6px;animation:blink 1s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
+
+/* ====== HEADER ====== */
+header{background:linear-gradient(180deg,var(--white) 0%,#F0FFF4 100%);position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(27,107,58,0.15);border-bottom:4px solid var(--deep-green);}
+.header-top{background:var(--deep-green);color:white;padding:6px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;font-weight:600;}
+.htop-left{display:flex;gap:16px;align-items:center;font-family:'Tiro Devanagari Hindi',serif;}
+.htop-right{display:flex;gap:12px;align-items:center;}
+.htop-phone{background:var(--gold);color:var(--dark);padding:4px 14px;border-radius:30px;font-weight:800;text-decoration:none;font-size:13px;transition:all 0.2s;}
+.htop-phone:hover{background:var(--saffron);color:white;}
+.header-main{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;flex-wrap:wrap;gap:10px;}
+.logo-wrap{display:flex;align-items:center;gap:14px;}
+.logo-icon{width:70px;height:70px;background:linear-gradient(135deg,var(--deep-green),#2E7D32);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 4px 16px rgba(27,107,58,0.3);animation:pulse 2.5s ease-in-out infinite;flex-shrink:0;}
+@keyframes pulse{0%,100%{box-shadow:0 4px 16px rgba(27,107,58,0.3),0 0 0 0 rgba(27,107,58,0.3);}50%{box-shadow:0 4px 16px rgba(27,107,58,0.3),0 0 0 10px rgba(27,107,58,0);}}
+.logo-text .name1{font-family:'Tiro Devanagari Hindi',serif;font-size:1.4rem;font-weight:700;color:var(--deep-green);line-height:1.2;}
+.logo-text .name2{font-family:'Tiro Devanagari Hindi',serif;font-size:1rem;color:var(--saffron);font-weight:700;}
+.logo-text .since{font-size:11px;color:#777;font-weight:600;margin-top:2px;}
+.header-cta{display:flex;flex-direction:column;gap:7px;align-items:flex-end;}
+.badge-lal{background:linear-gradient(135deg,#C62828,#B71C1C);color:white;padding:6px 14px;border-radius:8px;font-size:11px;font-weight:800;text-align:center;line-height:1.4;}
+.dr-lal-logo{font-size:10px;color:white;font-weight:900;letter-spacing:1px;}
+.cta-call-btn{background:linear-gradient(135deg,var(--saffron),#E65100);color:white;padding:8px 18px;border-radius:30px;font-size:13px;font-weight:800;text-decoration:none;display:flex;align-items:center;gap:6px;box-shadow:0 4px 12px rgba(255,107,26,0.35);transition:all 0.2s;}
+.cta-call-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(255,107,26,0.5);}
+
+/* NAV */
+nav{background:var(--deep-green);display:flex;justify-content:center;gap:2px;padding:0 20px;flex-wrap:wrap;}
+nav a{color:rgba(255,255,255,0.88);text-decoration:none;padding:10px 16px;font-size:13px;font-weight:700;font-family:'Tiro Devanagari Hindi',serif;transition:all 0.2s;border-bottom:3px solid transparent;display:block;}
+nav a:hover,nav a.active{color:var(--gold);border-bottom-color:var(--gold);}
+
+/* ====== HERO ====== */
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;padding:60px 20px;position:relative;overflow:hidden;background:#FFF8F0;}
+.hero-bg-art{position:absolute;inset:0;background:radial-gradient(ellipse at 20% 40%,rgba(27,107,58,0.08) 0%,transparent 55%),radial-gradient(ellipse at 80% 60%,rgba(255,107,26,0.08) 0%,transparent 55%),radial-gradient(ellipse at 50% 10%,rgba(21,101,192,0.06) 0%,transparent 50%);}
+/* Animated ECG line in hero */
+.ecg-container{position:absolute;bottom:15%;left:0;right:0;height:60px;opacity:0.12;}
+.ecg-svg{width:100%;height:100%;}
+.ecg-path{stroke:var(--red);stroke-width:2;fill:none;stroke-dasharray:2000;stroke-dashoffset:2000;animation:ecgDraw 3s linear forwards,ecgRepeat 3s linear 3s infinite;}
+@keyframes ecgDraw{to{stroke-dashoffset:0;}}
+@keyframes ecgRepeat{0%{stroke-dashoffset:0;}50%{stroke-dashoffset:-2000;}100%{stroke-dashoffset:-4000;}}
+/* Cross icons floating */
+.float-icon{position:absolute;font-size:2rem;opacity:0.06;animation:drift ease-in-out infinite;}
+.fi1{top:15%;left:5%;animation-duration:7s;animation-delay:0s;}
+.fi2{top:40%;right:8%;animation-duration:9s;animation-delay:2s;}
+.fi3{top:70%;left:15%;animation-duration:8s;animation-delay:4s;}
+.fi4{top:20%;right:25%;animation-duration:6s;animation-delay:1s;}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0deg);}50%{transform:translateY(-20px) rotate(10deg);}}
+.hero-content{position:relative;z-index:2;max-width:900px;text-align:center;}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--deep-green),#2E7D32);color:white;padding:8px 22px;border-radius:30px;font-size:13px;font-weight:700;margin-bottom:20px;font-family:'Tiro Devanagari Hindi',serif;box-shadow:0 4px 12px rgba(27,107,58,0.3);}
+.hero h1{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(2rem,5.5vw,3.8rem);font-weight:700;line-height:1.25;margin-bottom:10px;color:var(--dark);}
+.hero h1 .hl-saffron{color:var(--saffron);}
+.hero h1 .hl-green{color:var(--deep-green);}
+.hero-sub{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(1rem,2.2vw,1.2rem);color:#444;line-height:1.9;margin-bottom:8px;}
+.hero-tagline{background:linear-gradient(135deg,var(--light-green),var(--light-blue));border-left:5px solid var(--deep-green);border-radius:0 12px 12px 0;padding:14px 20px;margin:16px auto;max-width:680px;text-align:left;font-family:'Tiro Devanagari Hindi',serif;font-size:15px;color:#1B3A2A;line-height:1.85;font-weight:600;}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px;}
+.btn-primary{background:linear-gradient(135deg,var(--deep-green),#1B5E20);color:white;padding:14px 32px;border-radius:30px;font-size:15px;font-weight:800;text-decoration:none;font-family:'Tiro Devanagari Hindi',serif;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 0 #0D3B1A,0 10px 28px rgba(27,107,58,0.4);transition:all 0.2s;}
+.btn-primary:hover{transform:translateY(-4px);box-shadow:0 10px 0 #0D3B1A,0 14px 36px rgba(27,107,58,0.5);}
+.btn-secondary{background:linear-gradient(135deg,var(--saffron),#E65100);color:white;padding:14px 32px;border-radius:30px;font-size:15px;font-weight:800;text-decoration:none;font-family:'Tiro Devanagari Hindi',serif;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 0 #B34500,0 10px 28px rgba(255,107,26,0.4);transition:all 0.2s;}
+.btn-secondary:hover{transform:translateY(-4px);box-shadow:0 10px 0 #B34500,0 14px 36px rgba(255,107,26,0.5);}
+.btn-whatsapp{background:linear-gradient(135deg,#25D366,#128C7E);color:white;padding:14px 28px;border-radius:30px;font-size:15px;font-weight:800;text-decoration:none;font-family:'Tiro Devanagari Hindi',serif;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 0 #0A5940,0 10px 28px rgba(37,211,102,0.4);transition:all 0.2s;}
+.btn-whatsapp:hover{transform:translateY(-4px);}
+.timing-hero{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--gold),#FF8F00);color:white;padding:10px 22px;border-radius:30px;font-family:'Tiro Devanagari Hindi',serif;font-size:14px;font-weight:800;margin-top:18px;box-shadow:0 4px 12px rgba(249,168,37,0.4);}
+
+/* ====== STATS STRIP ====== */
+.stats-strip{background:var(--deep-green);padding:28px 20px;position:relative;z-index:5;}
+.stats-inner{display:flex;justify-content:center;flex-wrap:wrap;max-width:1100px;margin:0 auto;gap:0;}
+.stat-item{flex:1;min-width:130px;text-align:center;padding:14px 18px;border-right:1px solid rgba(255,255,255,0.15);}
+.stat-item:last-child{border-right:none;}
+.sn{font-size:2.2rem;font-weight:900;color:var(--gold);line-height:1;font-family:'Baloo 2',sans-serif;}
+.sl{font-family:'Tiro Devanagari Hindi',serif;font-size:12px;color:rgba(255,255,255,0.8);font-weight:600;margin-top:3px;}
+
+/* ====== SECTIONS ====== */
+section{padding:80px 20px;position:relative;z-index:2;}
+.sec-head{text-align:center;margin-bottom:50px;}
+.sec-eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--light-green);border:2px solid rgba(27,107,58,0.2);color:var(--deep-green);font-size:12px;font-weight:800;padding:5px 16px;border-radius:30px;margin-bottom:12px;letter-spacing:1px;text-transform:uppercase;}
+.sec-title{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(1.6rem,4vw,2.6rem);font-weight:700;line-height:1.3;margin-bottom:10px;color:var(--dark);}
+.sec-underline{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px;}
+.su-line{width:60px;height:4px;background:var(--saffron);border-radius:4px;}
+.su-dot{width:12px;height:12px;background:var(--deep-green);border-radius:50%;animation:sdb 1.5s ease-in-out infinite;}
+@keyframes sdb{0%,100%{transform:scale(1);}50%{transform:scale(1.5);}}
+
+/* ====== DOCTORS ====== */
+#doctors{background:linear-gradient(135deg,var(--white),var(--light-green));}
+.doctors-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;max-width:1000px;margin:0 auto;}
+.doc-card{background:white;border-radius:20px;overflow:hidden;box-shadow:0 8px 32px rgba(27,107,58,0.12);transition:transform 0.3s,box-shadow 0.3s;border:2px solid rgba(27,107,58,0.1);}
+.doc-card:hover{transform:translateY(-10px);box-shadow:0 20px 50px rgba(27,107,58,0.18);}
+.doc-banner{background:linear-gradient(135deg,var(--deep-green),#2E7D32);padding:28px 24px 20px;text-align:center;position:relative;}
+.doc-banner.saffron-banner{background:linear-gradient(135deg,#C62828,#B71C1C);}
+.doc-icon{width:80px;height:80px;background:rgba(255,255,255,0.18);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:36px;margin:0 auto 14px;border:3px solid rgba(255,255,255,0.35);}
+.doc-name{font-family:'Tiro Devanagari Hindi',serif;font-size:1.5rem;font-weight:700;color:white;}
+.doc-qual{font-size:12px;color:rgba(255,255,255,0.8);font-weight:600;margin-top:4px;}
+.doc-body{padding:20px 24px;}
+.doc-spec{display:flex;align-items:center;gap:10px;background:var(--light-green);border-radius:12px;padding:12px 16px;margin-bottom:14px;}
+.doc-spec.red-spec{background:#FFEBEE;}
+.doc-spec-icon{font-size:24px;flex-shrink:0;}
+.doc-spec-text{font-family:'Tiro Devanagari Hindi',serif;font-size:14px;font-weight:700;color:var(--dark);}
+.doc-timing{display:flex;gap:10px;flex-wrap:wrap;}
+.timing-chip{display:flex;align-items:center;gap:6px;background:var(--light-orange);border-radius:8px;padding:8px 12px;font-size:12px;font-weight:700;color:var(--dark);font-family:'Tiro Devanagari Hindi',serif;flex:1;min-width:120px;}
+.timing-chip .t-icon{font-size:16px;}
+.timing-chip.green-time{background:var(--light-green);}
+
+/* ====== TESTS ====== */
+#tests{background:linear-gradient(135deg,var(--light-orange),var(--light-blue));}
+.tests-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;max-width:1150px;margin:0 auto;}
+.test-card{background:white;border-radius:18px;padding:24px 20px;transition:all 0.3s;box-shadow:0 4px 16px rgba(0,0,0,0.07);border-top:5px solid var(--deep-green);cursor:pointer;position:relative;overflow:hidden;}
+.test-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--saffron),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform 0.3s;}
+.test-card:hover::after{transform:scaleX(1);}
+.test-card:hover{transform:translateY(-8px);box-shadow:0 16px 40px rgba(0,0,0,0.13);}
+.test-card.red-test{border-top-color:var(--red);}
+.test-card.blue-test{border-top-color:var(--sky-blue);}
+.test-card.saffron-test{border-top-color:var(--saffron);}
+.test-card.gold-test{border-top-color:var(--gold);}
+.tc-icon{font-size:32px;margin-bottom:12px;}
+.tc-name{font-family:'Tiro Devanagari Hindi',serif;font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:5px;}
+.tc-en{font-size:10px;color:#aaa;font-weight:600;margin-bottom:8px;letter-spacing:0.5px;}
+.tc-desc{font-family:'Tiro Devanagari Hindi',serif;font-size:12px;color:#666;line-height:1.75;}
+.avail-badge{display:inline-flex;align-items:center;gap:5px;background:var(--light-green);color:#1B6B3A;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;margin-top:10px;font-family:'Tiro Devanagari Hindi',serif;}
+.avail-dot{width:6px;height:6px;background:#1B6B3A;border-radius:50%;animation:blink 1s infinite;}
+.first-badge{display:inline-flex;align-items:center;gap:4px;background:linear-gradient(135deg,var(--gold),#FF8F00);color:white;font-size:10px;font-weight:800;padding:3px 8px;border-radius:20px;margin-left:6px;}
+
+/* ====== HISTORY TIMELINE ====== */
+#history{background:linear-gradient(180deg,var(--dark) 0%,#0F2A1A 100%);color:white;}
+#history .sec-title{color:white;}
+#history .sec-eyebrow{background:rgba(249,168,37,0.15);border-color:rgba(249,168,37,0.3);color:var(--gold);}
+.timeline{max-width:800px;margin:0 auto;position:relative;}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--saffron),var(--gold),var(--deep-green));transform:translateX(-50%);}
+.tl-item{display:flex;gap:24px;margin-bottom:40px;position:relative;}
+.tl-item:nth-child(even){flex-direction:row-reverse;}
+.tl-year{background:linear-gradient(135deg,var(--saffron),var(--gold));color:white;font-size:1.1rem;font-weight:900;padding:10px 18px;border-radius:12px;min-width:80px;text-align:center;align-self:flex-start;box-shadow:0 4px 12px rgba(255,107,26,0.4);flex-shrink:0;position:relative;z-index:2;}
+.tl-dot{position:absolute;left:50%;transform:translateX(-50%);top:14px;width:18px;height:18px;background:var(--gold);border-radius:50%;border:4px solid var(--dark);z-index:2;}
+.tl-content{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:16px;padding:20px;flex:1;}
+.tl-item:nth-child(even) .tl-content{text-align:right;}
+.tl-title{font-family:'Tiro Devanagari Hindi',serif;font-size:1.05rem;font-weight:700;color:var(--gold);margin-bottom:8px;}
+.tl-desc{font-family:'Tiro Devanagari Hindi',serif;font-size:13px;color:rgba(255,255,255,0.78);line-height:1.85;}
+@media(max-width:640px){
+  .timeline::before{left:24px;}
+  .tl-item,.tl-item:nth-child(even){flex-direction:column;padding-left:52px;}
+  .tl-dot{left:24px;}
+  .tl-item:nth-child(even) .tl-content{text-align:left;}
+}
+
+/* ====== TRUST OFFICERS ====== */
+.trust-section{background:linear-gradient(135deg,#0D3B1A,#0D1B2A);padding:50px 20px;text-align:center;position:relative;z-index:2;}
+.trust-title{font-family:'Tiro Devanagari Hindi',serif;font-size:1.5rem;font-weight:700;color:var(--gold);margin-bottom:8px;}
+.trust-sub{font-family:'Tiro Devanagari Hindi',serif;font-size:14px;color:rgba(255,255,255,0.7);margin-bottom:28px;}
+.trust-badges{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:900px;margin:0 auto;}
+.trust-badge{background:rgba(255,255,255,0.07);border:1px solid rgba(249,168,37,0.25);color:white;padding:10px 20px;border-radius:30px;font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;transition:all 0.2s;display:flex;align-items:center;gap:8px;}
+.trust-badge:hover{background:rgba(249,168,37,0.15);border-color:var(--gold);color:var(--gold);transform:scale(1.05);}
+
+/* ====== GALLERY ====== */
+#gallery{background:linear-gradient(135deg,var(--light-green),var(--white));}
+.gallery-tabs{display:flex;gap:10px;justify-content:center;margin-bottom:30px;flex-wrap:wrap;}
+.gtab{padding:10px 22px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer;transition:all 0.2s;font-family:'Tiro Devanagari Hindi',serif;border:2px solid var(--deep-green);color:var(--deep-green);background:white;}
+.gtab.active,.gtab:hover{background:var(--deep-green);color:white;}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;max-width:1100px;margin:0 auto;}
+.gallery-item{border-radius:16px;overflow:hidden;position:relative;box-shadow:0 6px 20px rgba(0,0,0,0.1);transition:transform 0.3s,box-shadow 0.3s;cursor:pointer;background:var(--light-green);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;}
+.gallery-item:hover{transform:scale(1.04);box-shadow:0 14px 40px rgba(0,0,0,0.18);}
+.gallery-item img{width:100%;height:100%;object-fit:cover;display:block;}
+.gallery-item video{width:100%;height:100%;object-fit:cover;}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.6),transparent);opacity:0;transition:opacity 0.3s;display:flex;align-items:flex-end;padding:14px;}
+.gallery-item:hover .gallery-overlay{opacity:1;}
+.gallery-label{color:white;font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;background:rgba(255,255,255,0.9);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 16px rgba(0,0,0,0.3);}
+/* Lightbox */
+.lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9999;align-items:center;justify-content:center;}
+.lightbox.open{display:flex;}
+.lb-inner{position:relative;max-width:90vw;max-height:90vh;}
+.lb-inner img,.lb-inner video{max-width:90vw;max-height:85vh;border-radius:12px;object-fit:contain;}
+.lb-close{position:absolute;top:-40px;right:0;color:white;font-size:28px;cursor:pointer;background:none;border:none;font-weight:700;}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.15);color:white;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;transition:background 0.2s;}
+.lb-nav:hover{background:rgba(255,255,255,0.3);}
+.lb-prev{left:-56px;}
+.lb-next{right:-56px;}
+
+/* ====== MAP & CONTACT ====== */
+#contact{background:linear-gradient(135deg,var(--light-orange),var(--light-blue));}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1100px;margin:0 auto;align-items:start;}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr;}}
+.contact-info{display:flex;flex-direction:column;gap:16px;}
+.ci-card{background:white;border-radius:16px;padding:20px;display:flex;gap:16px;align-items:flex-start;box-shadow:0 4px 16px rgba(0,0,0,0.07);transition:transform 0.2s;}
+.ci-card:hover{transform:translateX(6px);}
+.ci-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;}
+.green-icon{background:var(--light-green);}
+.saffron-icon{background:var(--light-orange);}
+.blue-icon{background:var(--light-blue);}
+.red-icon{background:#FFEBEE;}
+.ci-label{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--deep-green);margin-bottom:4px;}
+.ci-value{font-family:'Tiro Devanagari Hindi',serif;font-size:14px;color:var(--dark);font-weight:700;line-height:1.7;}
+.ci-value a{color:var(--saffron);text-decoration:none;font-weight:800;}
+.ci-value a:hover{color:var(--deep-green);}
+.map-container{border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,0.15);height:100%;min-height:400px;display:flex;flex-direction:column;gap:16px;}
+.map-frame{border-radius:16px;overflow:hidden;flex:1;min-height:320px;}
+.map-frame iframe{width:100%;height:100%;border:none;display:block;}
+.directions-btns{display:flex;gap:10px;flex-wrap:wrap;}
+.dir-btn{flex:1;background:var(--deep-green);color:white;padding:12px 16px;border-radius:12px;font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px;transition:all 0.2s;min-width:140px;}
+.dir-btn:hover{background:#1B5E20;transform:translateY(-2px);}
+.dir-btn.saf-btn{background:var(--saffron);}
+.dir-btn.saf-btn:hover{background:#E65100;}
+
+/* ====== QUERY / APPOINTMENT ====== */
+#appointment{background:linear-gradient(135deg,var(--deep-green),#1B5E20);}
+#appointment .sec-title{color:white;}
+#appointment .sec-eyebrow{background:rgba(249,168,37,0.2);border-color:rgba(249,168,37,0.4);color:var(--gold);}
+.appt-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1050px;margin:0 auto;align-items:start;}
+@media(max-width:768px){.appt-grid{grid-template-columns:1fr;}}
+.appt-form{background:white;border-radius:20px;padding:32px;box-shadow:0 16px 50px rgba(0,0,0,0.2);}
+.form-title{font-family:'Tiro Devanagari Hindi',serif;font-size:1.2rem;font-weight:700;color:var(--dark);margin-bottom:20px;}
+.form-group{margin-bottom:16px;}
+.form-group label{display:block;font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;color:#444;margin-bottom:6px;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;border:2px solid #E0E0E0;border-radius:12px;font-size:14px;font-family:'Tiro Devanagari Hindi',serif;color:var(--dark);transition:border-color 0.2s;background:var(--cream);}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--deep-green);background:white;}
+.form-group textarea{height:90px;resize:none;}
+.submit-btn{width:100%;background:linear-gradient(135deg,var(--saffron),#E65100);color:white;padding:14px;border-radius:12px;border:none;font-family:'Tiro Devanagari Hindi',serif;font-size:15px;font-weight:800;cursor:pointer;transition:all 0.2s;box-shadow:0 4px 0 #B34500;}
+.submit-btn:hover{transform:translateY(-3px);box-shadow:0 7px 0 #B34500;}
+.success-msg{display:none;background:var(--light-green);border:2px solid var(--deep-green);border-radius:12px;padding:16px;text-align:center;font-family:'Tiro Devanagari Hindi',serif;font-size:14px;color:var(--deep-green);font-weight:700;margin-top:12px;}
+.call-options{display:flex;flex-direction:column;gap:14px;}
+.call-opt{background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.2);border-radius:18px;padding:22px;display:flex;align-items:center;gap:16px;transition:all 0.2s;text-decoration:none;color:white;}
+.call-opt:hover{background:rgba(255,255,255,0.18);border-color:rgba(255,255,255,0.4);transform:translateX(8px);}
+.call-opt-icon{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;}
+.co-green{background:rgba(37,211,102,0.2);}
+.co-saffron{background:rgba(255,107,26,0.2);}
+.co-blue{background:rgba(21,101,192,0.2);}
+.call-opt-text .co-label{font-size:11px;color:rgba(255,255,255,0.7);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;}
+.call-opt-text .co-value{font-family:'Tiro Devanagari Hindi',serif;font-size:1.05rem;font-weight:800;}
+
+/* ====== SERVICES ====== */
+#services{background:linear-gradient(135deg,var(--white),var(--light-orange));}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;max-width:1100px;margin:0 auto;}
+.svc-card{background:white;border-radius:18px;padding:24px 18px;text-align:center;transition:all 0.3s;box-shadow:0 4px 14px rgba(0,0,0,0.07);border-bottom:4px solid var(--deep-green);}
+.svc-card:hover{transform:translateY(-10px);box-shadow:0 18px 40px rgba(0,0,0,0.13);}
+.svc-card.red-svc{border-bottom-color:var(--red);}
+.svc-card.saffron-svc{border-bottom-color:var(--saffron);}
+.svc-card.blue-svc{border-bottom-color:var(--sky-blue);}
+.svc-icon{font-size:38px;margin-bottom:12px;display:block;}
+.svc-name{font-family:'Tiro Devanagari Hindi',serif;font-size:14px;font-weight:700;color:var(--dark);}
+
+/* ====== DR LAL ====== */
+.drlal-section{background:linear-gradient(135deg,#B71C1C,#C62828);color:white;padding:52px 20px;text-align:center;position:relative;z-index:2;}
+.drlal-title{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(1.3rem,3.5vw,2rem);font-weight:700;margin-bottom:10px;}
+.drlal-sub{font-family:'Tiro Devanagari Hindi',serif;font-size:15px;color:rgba(255,255,255,0.85);margin-bottom:24px;max-width:600px;margin-left:auto;margin-right:auto;}
+.drlal-chips{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;}
+.dlchip{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);color:white;padding:8px 18px;border-radius:30px;font-size:13px;font-weight:700;font-family:'Tiro Devanagari Hindi',serif;}
+.drlal-phone{display:inline-flex;align-items:center;gap:10px;background:white;color:var(--red);padding:12px 28px;border-radius:30px;font-size:1.1rem;font-weight:900;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,0.2);transition:all 0.2s;}
+.drlal-phone:hover{transform:scale(1.05);}
+
+/* ====== FLOATING BUTTONS ====== */
+.float-btns{position:fixed;bottom:24px;right:20px;display:flex;flex-direction:column;gap:10px;z-index:999;}
+.fab{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,0.25);transition:all 0.2s;}
+.fab:hover{transform:scale(1.15);}
+.fab-wa{background:linear-gradient(135deg,#25D366,#128C7E);}
+.fab-call{background:linear-gradient(135deg,var(--saffron),#E65100);animation:fab-pulse 2s ease-in-out infinite;}
+@keyframes fab-pulse{0%,100%{box-shadow:0 4px 16px rgba(255,107,26,0.4),0 0 0 0 rgba(255,107,26,0.4);}50%{box-shadow:0 4px 16px rgba(255,107,26,0.4),0 0 0 10px rgba(255,107,26,0);}}
+
+/* FADE IN */
+.fade-up{opacity:0;transform:translateY(30px);transition:opacity 0.65s ease,transform 0.65s ease;}
+.fade-up.visible{opacity:1;transform:translateY(0);}
+
+/* FOOTER */
+footer{background:linear-gradient(135deg,#0D1B2A,#0D3B1A);color:rgba(255,255,255,0.75);text-align:center;padding:36px 20px;}
+.footer-logo{font-family:'Tiro Devanagari Hindi',serif;font-size:1.2rem;font-weight:700;color:white;margin-bottom:10px;}
+footer p{font-family:'Tiro Devanagari Hindi',serif;font-size:13px;line-height:2;margin-bottom:6px;}
+.ft-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:14px 0;}
+.ft-links a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:13px;transition:color 0.2s;}
+.ft-links a:hover{color:var(--gold);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);margin-top:18px;padding-top:14px;font-size:12px;color:rgba(255,255,255,0.45);}
+
+@media(max-width:600px){
+  .header-main{padding:10px 14px;}
+  .logo-text .name1{font-size:1.1rem;}
+  nav a{padding:8px 10px;font-size:12px;}
+  section{padding:56px 14px;}
+  .timeline::before{left:20px;}
+  .lb-prev{left:-36px;}
+  .lb-next{right:-36px;}
+}
+</style>
+</head>
+<body>
+
+
+
+<!-- EMERGENCY MARQUEE -->
+<div class="emergency-bar">
+  <div class="emergency-inner">
+    <span><span class="red-dot"></span>⚕️ गढ़वा का पहला कम्प्यूटराइज़्ड पैथोलॉजी सेन्टर – 6 फ़रवरी 2002 से आपकी सेवा में</span>
+    <span>🩸 डॉ. लाल पैथ लैब्स का गढ़वा जिले का पहला फ्रेंचाइज़ी केन्द्र – 2006 से</span>
+    <span>📞 अभी सम्पर्क करें: 8709503908</span>
+    <span>⏰ दोपहर 12 से 3 बजे | संध्या 6 से 8 बजे</span>
+    <span><span class="red-dot"></span>⚕️ गढ़वा का पहला कम्प्यूटराइज़्ड पैथोलॉजी सेन्टर – 6 फ़रवरी 2002 से आपकी सेवा में</span>
+    <span>🩸 डॉ. लाल पैथ लैब्स का गढ़वा जिले का पहला फ्रेंचाइज़ी केन्द्र – 2006 से</span>
+    <span>📞 अभी सम्पर्क करें: 8709503908</span>
+    <span>⏰ दोपहर 12 से 3 बजे | संध्या 6 से 8 बजे</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-top">
+    <div class="htop-left">
+      <span>📍 गढ़वा, झारखंड</span>
+      <span>|</span>
+      <span>🕐 सोम-शनि: 8AM - 8PM</span>
+      <span>|</span>
+      <span>🌟 2002 से आपकी सेवा में</span>
+    </div>
+    <div class="htop-right">
+      <a href="tel:8709503908" class="htop-phone">📞 8709503908</a>
+    </div>
+  </div>
+  <div class="header-main">
+    <div class="logo-wrap">
+      <div class="logo-icon">🏥</div>
+      <div class="logo-text">
+        <div class="name1">मॉडर्न डायग्नोस्टिक सेन्टर</div>
+        <div class="name2">एवं अग्रवाल मेडिकल हॉल</div>
+        <div class="since">✅ विश्वसनीय जाँच • सटीक रिपोर्ट • बेहतर स्वास्थ्य</div>
+      </div>
+    </div>
+    <div class="header-cta">
+      <div class="badge-lal">
+        <div class="dr-lal-logo">DR. LAL PATHLABS</div>
+        <div style="font-size:9px;font-weight:600;opacity:0.85;">अधिकृत कलेक्शन सेन्टर | गढ़वा</div>
+      </div>
+      <a href="tel:8709503908" class="cta-call-btn">📞 अभी कॉल करें</a>
+    </div>
+  </div>
+  <nav>
+    <a href="#home">🏠 होम</a>
+    <a href="#doctors">👨‍⚕️ हमारे डॉक्टर</a>
+    <a href="#tests">🔬 जाँच सेवाएँ</a>
+    <a href="#history">📖 हमारा इतिहास</a>
+    <a href="#gallery">📸 गैलरी</a>
+    <a href="#contact">📍 पता</a>
+    <a href="#appointment">📋 अपॉइन्टमेन्ट</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-art"></div>
+  <div class="ecg-container">
+    <svg class="ecg-svg" viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path class="ecg-path" d="M0,30 L100,30 L120,30 L130,5 L140,55 L150,5 L160,30 L200,30 L300,30 L320,30 L330,5 L340,55 L350,5 L360,30 L400,30 L500,30 L520,30 L530,5 L540,55 L550,5 L560,30 L600,30 L700,30 L720,30 L730,5 L740,55 L750,5 L760,30 L800,30 L900,30 L920,30 L930,5 L940,55 L950,5 L960,30 L1000,30 L1100,30 L1120,30 L1130,5 L1140,55 L1150,5 L1160,30 L1200,30" />
+    </svg>
+  </div>
+  <div class="hero-content fade-up">
+    <div class="hero-tag">🌟 गढ़वा का सबसे भरोसेमंद डायग्नोस्टिक सेन्टर</div>
+    <h1>
+      <span class="hl-green">आपका स्वास्थ्य,</span><br>
+      <span class="hl-saffron">हमारी पहली प्राथमिकता</span>
+    </h1>
+    <p class="hero-sub">विश्वसनीय जाँच • सटीक रिपोर्ट • किफ़ायती इलाज</p>
+    <div class="hero-tagline">
+      🏆 <strong>6 फ़रवरी 2002</strong> से गढ़वा की सेवा में। गढ़वा का <strong>पहला कम्प्यूटराइज़्ड पैथोलॉजी सेन्टर</strong> — जहाँ DC, SP, DDC, Judge, CRPF और सभी प्रशासनिक अधिकारी विश्वास करते हैं।
+    </div>
+    <div class="hero-btns">
+      <a href="tel:8709503908" class="btn-primary">📞 अभी कॉल करें</a>
+      <a href="#appointment" class="btn-secondary">📋 अपॉइन्टमेन्ट बुक करें</a>
+      <a href="https://wa.me/918709503908" class="btn-whatsapp" target="_blank">💬 WhatsApp</a>
+    </div>
+    <div>
+      <span class="timing-hero">⏰ दोपहर 12–3 बजे | संध्या 6–8 बजे | आपातकाल में 24/7</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item fade-up">
+      <div class="sn">22+</div>
+      <div class="sl">वर्षों का अनुभव</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="sn">50,000+</div>
+      <div class="sl">सन्तुष्ट मरीज़</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="sn">100+</div>
+      <div class="sl">जाँच सेवाएँ</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="sn">24–48</div>
+      <div class="sl">घन्टे में रिपोर्ट</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="sn">2002</div>
+      <div class="sl">से गढ़वा में #1</div>
+    </div>
+  </div>
+</div>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">👨‍⚕️ हमारे विशेषज्ञ</div>
+    <h2 class="sec-title">अनुभवी और योग्य डॉक्टर</h2>
+    <div class="sec-underline"><div class="su-line"></div><div class="su-dot"></div><div class="su-line"></div></div>
+  </div>
+  <div class="doctors-grid fade-up">
+    <!-- Dr Amit Kumar -->
+    <div class="doc-card">
+      <div class="doc-banner">
+        <div class="doc-icon">👨‍⚕️</div>
+        <div class="doc-name">डॉ. अमित कुमार</div>
+        <div class="doc-qual">MBBS, K.G.M.C. Lucknow | M.D. (Medicine)</div>
+      </div>
+      <div class="doc-body">
+        <div class="doc-spec">
+          <div class="doc-spec-icon">🩺</div>
+          <div class="doc-spec-text">जनरल फिज़िशियन<br><small style="font-weight:600;color:#666;">General Physician</small></div>
+        </div>
+        <div class="doc-timing">
+          <div class="timing-chip">
+            <span class="t-icon">☀️</span>
+            <span>दोपहर 12 से 3 बजे</span>
+          </div>
+          <div class="timing-chip green-time">
+            <span class="t-icon">🌙</span>
+            <span>संध्या 6 से 8 बजे</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Dr Pallavi Singh -->
+    <div class="doc-card">
+      <div class="doc-banner saffron-banner">
+        <div class="doc-icon">👩‍⚕️</div>
+        <div class="doc-name">डॉ. पल्लवी सिंह</div>
+        <div class="doc-qual">MBBS, JR (OBS & GYN) | भगवान महावीर हॉस्पिटल, नई दिल्ली</div>
+      </div>
+      <div class="doc-body">
+        <div class="doc-spec red-spec">
+          <div class="doc-spec-icon">🤱</div>
+          <div class="doc-spec-text">स्त्री एवं प्रसूति रोग विशेषज्ञ<br><small style="font-weight:600;color:#666;">OBS & GYN | Gynecologist</small></div>
+        </div>
+        <div style="background:var(--light-green);border-radius:10px;padding:10px 14px;font-family:'Tiro Devanagari Hindi',serif;font-size:13px;color:#1B3A2A;font-weight:600;">
+          📍 अग्रवाल मेडिकल एंड केयर सेन्टर<br>
+          गढ़वा ब्लॉक के सामने, HK पेट्रोल पम्प के पीछे,<br>
+          Second School के बगल से 100 मीटर अंदर, गढ़वा<br>
+          🏛️ चिकित्सा पदाधिकारी, झारखंड सरकार
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">🏥 हमारी सुविधाएँ</div>
+    <h2 class="sec-title">एक ही छत के नीचे सम्पूर्ण स्वास्थ्य सेवा</h2>
+    <div class="sec-underline"><div class="su-line"></div><div class="su-dot"></div><div class="su-line"></div></div>
+  </div>
+  <div class="services-grid fade-up">
+    <div class="svc-card"><span class="svc-icon">🔬</span><div class="svc-name">हाईटेक पैथोलॉजी</div></div>
+    <div class="svc-card red-svc"><span class="svc-icon">🩻</span><div class="svc-name">डिजिटल X-Ray</div></div>
+    <div class="svc-card saffron-svc"><span class="svc-icon">💨</span><div class="svc-name">नेबुलाइज़र एवं ऑक्सीजन</div></div>
+    <div class="svc-card blue-svc"><span class="svc-icon">🤱</span><div class="svc-name">नॉर्मल प्रसव सुविधा</div></div>
+    <div class="svc-card"><span class="svc-icon">🩸</span><div class="svc-name">रक्त जाँच (CBC)</div></div>
+    <div class="svc-card red-svc"><span class="svc-icon">💊</span><div class="svc-name">दवाई की दुकान</div></div>
+    <div class="svc-card saffron-svc"><span class="svc-icon">🫀</span><div class="svc-name">फ्रेकजा/पेट से पानी निकालना</div></div>
+    <div class="svc-card blue-svc"><span class="svc-icon">🧪</span><div class="svc-name">डॉ. लाल पैथ लैब्स</div></div>
+  </div>
+</section>
+
+<!-- TESTS -->
+<section id="tests">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">🔬 जाँच सेवाएँ</div>
+    <h2 class="sec-title">गढ़वा में पहली बार उपलब्ध जाँचें</h2>
+    <div class="sec-underline"><div class="su-line"></div><div class="su-dot"></div><div class="su-line"></div></div>
+    <p style="font-family:'Tiro Devanagari Hindi',serif;color:#555;font-size:14px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto;line-height:1.85;">जो जाँचें पहले गढ़वा में उपलब्ध नहीं थीं, वो सभी मॉडर्न डायग्नोस्टिक सेन्टर ने शुरू की।</p>
+  </div>
+  <div class="tests-grid fade-up">
+    <div class="test-card">
+      <div class="tc-icon">🩸</div>
+      <div class="tc-name">रक्त जाँच (CBC)</div>
+      <div class="tc-en">Complete Blood Count</div>
+      <div class="tc-desc">प्लेटलेट्स सहित पूर्ण रक्त गणना। गढ़वा में पहली बार मॉडर्न डायग्नोस्टिक ने शुरू की।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+      <span class="first-badge">🏆 पहली बार</span>
+    </div>
+    <div class="test-card blue-test">
+      <div class="tc-icon">🦋</div>
+      <div class="tc-name">थायराइड जाँच</div>
+      <div class="tc-en">Thyroid Function Test</div>
+      <div class="tc-desc">पहले Ranbaxy Mumbai से सैम्पल भेजा जाता था। अब 24-48 घन्टे में रिपोर्ट।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>24-48 घन्टे में रिपोर्ट</span>
+      <span class="first-badge">🏆 पहली बार</span>
+    </div>
+    <div class="test-card saffron-test">
+      <div class="tc-icon">💛</div>
+      <div class="tc-name">पीलिया (जॉन्डिस) जाँच</div>
+      <div class="tc-en">Bile Salt, Bile Pigment, Urobilinogen</div>
+      <div class="tc-desc">जॉन्डिस के लिए विशेष जाँच — Bile Salt, Bile Pigment एवं Urobilinogen।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+    </div>
+    <div class="test-card red-test">
+      <div class="tc-icon">🦠</div>
+      <div class="tc-name">कालाज़ार जाँच</div>
+      <div class="tc-en">Aldehyde Test (Kala-Azar)</div>
+      <div class="tc-desc">कालाज़ार रोग के लिए Aldehyde Test — अन्य labs में उपलब्ध नहीं।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+      <span class="first-badge">🏆 एकमात्र</span>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon">🔬</div>
+      <div class="tc-name">Skin Smear AFB</div>
+      <div class="tc-en">Skin Smear for AFB (Leprosy)</div>
+      <div class="tc-desc">कुष्ठ रोग की जाँच — Skin Smear for AFB — विशेष सुविधा।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+    </div>
+    <div class="test-card blue-test">
+      <div class="tc-icon">💧</div>
+      <div class="tc-name">Pleural Fluid जाँच</div>
+      <div class="tc-en">Pleural Fluid Examination</div>
+      <div class="tc-desc">Routine, Cytology, Biochemical, ADA, Acetic Fluid test — फेफड़े से पानी की जाँच।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+    </div>
+    <div class="test-card saffron-test">
+      <div class="tc-icon">⚡</div>
+      <div class="tc-name">Electrolyte जाँच</div>
+      <div class="tc-en">Na, K, Ca, Cl Electrolyte Test</div>
+      <div class="tc-desc">Sodium, Potassium, Calcium, Chloride — गढ़वा में पहली बार मॉडर्न डायग्नोस्टिक में।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+      <span class="first-badge">🏆 पहली बार</span>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon">🧫</div>
+      <div class="tc-name">Urine Culture जाँच</div>
+      <div class="tc-en">Urine Culture & Sensitivity</div>
+      <div class="tc-desc">Urine Routine Microscopic, Urine Culture — मूत्र की विशेष जाँच।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+    </div>
+    <div class="test-card red-test">
+      <div class="tc-icon">💩</div>
+      <div class="tc-name">Stool जाँच</div>
+      <div class="tc-en">Stool R/E, C/S, Occult Blood, Reducing Sugar</div>
+      <div class="tc-desc">Stool Routine Examination, Culture, Occult Blood, Reducing Sugar — सम्पूर्ण पेट जाँच।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+    </div>
+    <div class="test-card blue-test">
+      <div class="tc-icon">🧪</div>
+      <div class="tc-name">Semen Analysis</div>
+      <div class="tc-en">Semen Analysis Test</div>
+      <div class="tc-desc">पुरुष प्रजनन क्षमता की जाँच — Semen Analysis।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+    </div>
+    <div class="test-card saffron-test">
+      <div class="tc-icon">🩻</div>
+      <div class="tc-name">डिजिटल X-Ray</div>
+      <div class="tc-en">Digital X-Ray</div>
+      <div class="tc-desc">गढ़वा का पहला डिजिटल X-Ray — मॉडर्न डायग्नोस्टिक सेन्टर में शुरू।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+      <span class="first-badge">🏆 पहला डिजिटल</span>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon">💧</div>
+      <div class="tc-name">24 घन्टे Urine Protein</div>
+      <div class="tc-en">24-Hour Urine Protein Test</div>
+      <div class="tc-desc">24 घन्टे Urine Protein — किडनी की विशेष जाँच। गढ़वा में पहली बार।</div>
+      <span class="avail-badge"><span class="avail-dot"></span>उपलब्ध</span>
+      <span class="first-badge">🏆 पहली बार</span>
+    </div>
+  </div>
+</section>
+
+<!-- DR LAL SECTION -->
+<div class="drlal-section">
+  <div class="fade-up">
+    <div style="font-size:48px;margin-bottom:12px;">🩸</div>
+    <div class="drlal-title">डॉ. लाल पैथ लैब्स — गढ़वा का पहला अधिकृत केन्द्र</div>
+    <div class="drlal-sub">2006 से डॉ. लाल पैथ लैब्स का गढ़वा जिले का पहला फ्रेंचाइज़ी। Ranchi और Delhi से जाँच करवाकर बेहतर सुविधा।</div>
+    <div class="drlal-chips">
+      <div class="dlchip">रक्त जाँच</div>
+      <div class="dlchip">पेशाब जाँच</div>
+      <div class="dlchip">शुगर जाँच</div>
+      <div class="dlchip">थायराइड जाँच</div>
+      <div class="dlchip">लिवर प्रोफ़ाइल</div>
+      <div class="dlchip">स्टूल जाँच</div>
+      <div class="dlchip">24-48 घन्टे में रिपोर्ट</div>
+    </div>
+    <a href="tel:8709503908" class="drlal-phone">📞 8709503908 — जाँच बुक करें</a>
+  </div>
+</div>
+
+<!-- HISTORY TIMELINE -->
+<section id="history">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">📖 हमारा सफ़र</div>
+    <h2 class="sec-title">22 साल की गौरवशाली यात्रा</h2>
+    <div class="sec-underline"><div class="su-line"></div><div class="su-dot"></div><div class="su-line"></div></div>
+  </div>
+  <div class="timeline fade-up">
+    <div class="tl-item">
+      <div class="tl-year">2002</div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-title">🚀 गढ़वा का पहला कम्प्यूटराइज़्ड पैथोलॉजी</div>
+        <div class="tl-desc">6 फ़रवरी 2002 को मॉडर्न डायग्नोस्टिक सेन्टर की शुरुआत। गढ़वा का पहला कम्प्यूटराइज़्ड पैथोलॉजी सेन्टर। Urine Culture, Stool, Bile Salt/Pigment, Urobilinogen — जो पहले गढ़वा में कहीं उपलब्ध नहीं थे।</div>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2002–04</div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-title">🦋 थायराइड जाँच की शुरुआत</div>
+        <div class="tl-desc">Ranbaxy Company Mumbai से पहली बार थायराइड जाँच। Sample Patna के रास्ते Mumbai भेजा जाता था — Plain से — 3-5 दिन में रिपोर्ट आती थी। गढ़वा में पहली बार यह सुविधा।</div>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2004–05</div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-title">⚡ गढ़वा में पहला Electrolyte Test</div>
+        <div class="tl-desc">Na, K, Ca, Cl Electrolyte Test — CBC Manual (Platelets) — 24 घन्टे Urine Protein — ये सब पहली बार मॉडर्न डायग्नोस्टिक सेन्टर में उपलब्ध हुए।</div>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2006</div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-title">🩸 डॉ. लाल पैथ लैब्स का पहला फ्रेंचाइज़ी</div>
+        <div class="tl-desc">गढ़वा जिले का पहला Dr. Lal PathlabsPvt. Ltd. फ्रेंचाइज़ी। Ranchi से Delhi तक जाँच करवाकर 24-48 घन्टे में रिपोर्ट। Semen Analysis, Aldehyde Test, Skin Smear AFB — सभी विशेष जाँचें।</div>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2008+</div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-title">🩻 गढ़वा का पहला डिजिटल X-Ray</div>
+        <div class="tl-desc">मॉडर्न डायग्नोस्टिक सेन्टर ने गढ़वा में पहला Digital X-Ray शुरू किया। Pleural Fluid Examination (Cytology, Biochemical, ADA) — फेफड़े की विशेष जाँच।</div>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2024</div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-title">🌟 22+ वर्षों की विश्वसनीय सेवा</div>
+        <div class="tl-desc">DC R.P. Sinha Sir, Neha Arora Mam, Dinesh Yadav Sir, CRPF CO, सभी BDO, DDC, Judge Saheb — गढ़वा के सभी प्रशासनिक अधिकारियों का विश्वास। 50,000+ सन्तुष्ट परिवार।</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST OFFICERS -->
+<div class="trust-section">
+  <div class="fade-up">
+    <div style="font-size:40px;margin-bottom:10px;">🏛️</div>
+    <div class="trust-title">प्रशासनिक अधिकारियों का विश्वास</div>
+    <div class="trust-sub">गढ़वा के सभी वरिष्ठ अधिकारी मॉडर्न डायग्नोस्टिक सेन्टर पर भरोसा करते हैं</div>
+    <div class="trust-badges">
+      <div class="trust-badge">👨‍💼 DC — R.P. Sinha Sir</div>
+      <div class="trust-badge">👩‍💼 DC — Neha Arora Mam</div>
+      <div class="trust-badge">👨‍💼 DC — Dinesh Yadav Sir</div>
+      <div class="trust-badge">🎖️ SP साहब</div>
+      <div class="trust-badge">⚖️ DDC साहब</div>
+      <div class="trust-badge">👨‍⚖️ Judge साहब</div>
+      <div class="trust-badge">🪖 CRPF CO साहब</div>
+      <div class="trust-badge">🪖 CRPF Dr. Chaher Sir</div>
+      <div class="trust-badge">👨‍💼 BDO साहब</div>
+      <div class="trust-badge">🏛️ सभी प्रशासनिक अधिकारी</div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">📸 गैलरी</div>
+    <h2 class="sec-title">हमारी झलकियाँ</h2>
+    <div class="sec-underline"><div class="su-line"></div><div class="su-dot"></div><div class="su-line"></div></div>
+    <p style="font-family:'Tiro Devanagari Hindi',serif;color:#555;font-size:14px;margin-top:12px;">हमारे केन्द्र, डॉक्टर एवं सुविधाओं की तस्वीरें और वीडियो</p>
+  </div>
+  <div class="gallery-tabs fade-up">
+    <div class="gtab active" onclick="filterGallery('all',this)">सभी</div>
+    <div class="gtab" onclick="filterGallery('photo',this)">📸 तस्वीरें</div>
+    <div class="gtab" onclick="filterGallery('video',this)">🎥 वीडियो</div>
+  </div>
+  <div class="gallery-grid fade-up" id="galleryGrid">
+    <!-- Pre-loaded images from uploads -->
+    <div class="gallery-item" data-type="photo" onclick="openLightbox(0)">
+      <img src="data:image/jpeg;base64,PLACEHOLDER_IMG1" alt="मॉडर्न डायग्नोस्टिक सेन्टर" onerror="this.parentElement.querySelector('.gallery-placeholder').style.display='flex';this.style.display='none';">
+      <div class="gallery-placeholder" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#E8F5E9,#C8E6C9);">
+        <span style="font-size:40px;">🏥</span>
+        <span style="font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;color:#1B6B3A;">मॉडर्न डायग्नोस्टिक बैनर</span>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">📋 सेन्टर का बैनर</div></div>
+    </div>
+    <div class="gallery-item" data-type="photo" onclick="openLightbox(1)">
+      <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#FFF3E0,#FFE0B2);">
+        <span style="font-size:40px;">👨‍⚕️</span>
+        <span style="font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;color:#E65100;">डॉक्टर एवं टीम</span>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">👨‍⚕️ उद्घाटन समारोह</div></div>
+    </div>
+    <div class="gallery-item" data-type="photo" onclick="openLightbox(2)">
+      <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#E3F2FD,#BBDEFB);">
+        <span style="font-size:40px;">🏥</span>
+        <span style="font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;color:#1565C0;">अग्रवाल मेडिकल केयर</span>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">🏥 अग्रवाल मेडिकल केयर सेन्टर</div></div>
+    </div>
+    <div class="gallery-item" data-type="video" onclick="openVideoLightbox('video1')">
+      <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#FCE4EC,#F8BBD9);">
+        <span style="font-size:40px;">🎥</span>
+        <span style="font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;color:#C62828;">वीडियो 1</span>
+      </div>
+      <div class="play-btn">▶</div>
+      <div class="gallery-overlay"><div class="gallery-label">🎥 केन्द्र का वीडियो</div></div>
+    </div>
+    <div class="gallery-item" data-type="video" onclick="openVideoLightbox('video2')">
+      <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#F3E5F5,#E1BEE7);">
+        <span style="font-size:40px;">🎥</span>
+        <span style="font-family:'Tiro Devanagari Hindi',serif;font-size:13px;font-weight:700;color:#6A1B9A;">वीडियो 2</span>
+      </div>
+      <div class="play-btn">▶</div>
+      <div class="gallery-overlay"><div class="gallery-label">🎥 सेवाओं का वीडियो</div></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lb-inner">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <button class="lb-nav lb-prev" onclick="event.stopPropagation();navLightbox(-1)">‹</button>
+    <div id="lbContent"></div>
+    <button class="lb-nav lb-next" onclick="event.stopPropagation();navLightbox(1)">›</button>
+  </div>
+</div>
+
+<!-- MAP & CONTACT -->
+<section id="contact">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">📍 हमारा पता</div>
+    <h2 class="sec-title">हमें यहाँ खोजें</h2>
+    <div class="sec-underline"><div class="su-line"></div><div class="su-dot"></div><div class="su-line"></div></div>
+  </div>
+  <div class="contact-grid fade-up">
+    <div class="contact-info">
+      <div class="ci-card">
+        <div class="ci-icon green-icon">🏥</div>
+        <div>
+          <div class="ci-label">मॉडर्न डायग्नोस्टिक सेन्टर</div>
+          <div class="ci-value">पुलिस कन्ट्रोल रूम के सामने,<br>चिनिया मोड़ एवं थाना के बीच में,<br><strong>गढ़वा, झारखंड</strong></div>
+        </div>
+      </div>
+      <div class="ci-card">
+        <div class="ci-icon saffron-icon">🏥</div>
+        <div>
+          <div class="ci-label">अग्रवाल मेडिकल एंड केयर सेन्टर</div>
+          <div class="ci-value">गढ़वा ब्लॉक के सामने (HK पेट्रोल पम्प के पीछे),<br>Second School के बगल से गली में<br><strong>100 मीटर अंदर, गढ़वा</strong></div>
+        </div>
+      </div>
+      <div class="ci-card">
+        <div class="ci-icon green-icon">📞</div>
+        <div>
+          <div class="ci-label">सम्पर्क करें</div>
+          <div class="ci-value">
+            <a href="tel:8709503908">📞 8709503908</a><br>
+            <a href="https://wa.me/918709503908">💬 WhatsApp करें</a>
+          </div>
+        </div>
+      </div>
+      <div class="ci-card">
+        <div class="ci-icon blue-icon">⏰</div>
+        <div>
+          <div class="ci-label">समय</div>
+          <div class="ci-value">☀️ दोपहर 12 बजे से 3 बजे तक<br>🌙 संध्या 6 बजे से 8 बजे तक<br>🚨 आपातकाल में 24 घन्टे</div>
+        </div>
+      </div>
+    </div>
+    <div class="map-container">
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3645.3!2d83.78!3d24.15!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDA5JzAwLjAiTiA4M8KwNDYnNDguMCJF!5e0!3m2!1shi!2sin!4v1640000000000!5m2!1shi!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Modern Diagnostic Centre Garhwa Location">
+        </iframe>
+      </div>
+      <div class="directions-btns">
+        <a href="https://maps.google.com/?q=Modern+Diagnostic+Centre+Garhwa+Jharkhand" target="_blank" class="dir-btn">
+          🗺️ Google Maps खोलें
+        </a>
+        <a href="https://maps.google.com/?q=Modern+Diagnostic+Centre+Garhwa&navigate=yes" target="_blank" class="dir-btn saf-btn">
+          🧭 रास्ता देखें
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+  <div class="sec-head fade-up">
+    <div class="sec-eyebrow">📋 अपॉइन्टमेन्ट</div>
+    <h2 class="sec-title">आज ही सम्पर्क करें</h2>
+    <div class="sec-underline"><div class="su-line" style="background:rgba(255,255,255,0.5);"></div><div class="su-dot" style="background:var(--gold);"></div><div class="su-line" style="background:rgba(255,255,255,0.5);"></div></div>
+  </div>
+  <div class="appt-grid fade-up">
+    <div class="appt-form">
+      <div class="form-title">📝 जाँच / अपॉइन्टमेन्ट बुक करें</div>
+      <div class="form-group">
+        <label>👤 आपका नाम</label>
+        <input type="text" placeholder="अपना पूरा नाम लिखें..." id="fName">
+      </div>
+      <div class="form-group">
+        <label>📞 मोबाइल नम्बर</label>
+        <input type="tel" placeholder="अपना मोबाइल नम्बर..." id="fPhone">
+      </div>
+      <div class="form-group">
+        <label>🔬 किस जाँच की ज़रूरत है?</label>
+        <select id="fTest">
+          <option value="">-- जाँच चुनें --</option>
+          <option>रक्त जाँच (CBC)</option>
+          <option>थायराइड जाँच</option>
+          <option>शुगर जाँच</option>
+          <option>लिवर प्रोफ़ाइल</option>
+          <option>पेशाब जाँच</option>
+          <option>Stool जाँच</option>
+          <option>Electrolyte Test</option>
+          <option>X-Ray</option>
+          <option>डॉ. अमित कुमार से परामर्श</option>
+          <option>डॉ. पल्लवी सिंह से परामर्श</option>
+          <option>अन्य जाँच</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>📝 अन्य जानकारी (वैकल्पिक)</label>
+        <textarea placeholder="कोई विशेष जानकारी या समस्या लिखें..." id="fMsg"></textarea>
+      </div>
+      <button class="submit-btn" onclick="submitForm()">📞 अभी कॉल करके बुक करें</button>
+      <div class="success-msg" id="successMsg">✅ आपकी जानकारी मिल गई! हम जल्द ही आपसे सम्पर्क करेंगे। या सीधे 8709503908 पर कॉल करें।</div>
+    </div>
+    <div class="call-options">
+      <a href="tel:8709503908" class="call-opt">
+        <div class="call-opt-icon co-saffron">📞</div>
+        <div class="call-opt-text">
+          <div class="co-label">सीधे फोन करें</div>
+          <div class="co-value">8709503908</div>
+        </div>
+      </a>
+      <a href="https://wa.me/918709503908?text=नमस्ते, मुझे जाँच / अपॉइन्टमेन्ट बुक करना है।" target="_blank" class="call-opt">
+        <div class="call-opt-icon co-green">💬</div>
+        <div class="call-opt-text">
+          <div class="co-label">WhatsApp पर मैसेज करें</div>
+          <div class="co-value">WhatsApp: 8709503908</div>
+        </div>
+      </a>
+      <a href="https://maps.google.com/?q=Modern+Diagnostic+Centre+Garhwa" target="_blank" class="call-opt">
+        <div class="call-opt-icon co-blue">📍</div>
+        <div class="call-opt-text">
+          <div class="co-label">हमारा पता</div>
+          <div class="co-value">पुलिस कन्ट्रोल रूम के सामने, चिनिया मोड़, गढ़वा</div>
+        </div>
+      </a>
+      <div class="call-opt" style="cursor:default;border-color:rgba(249,168,37,0.4);background:rgba(249,168,37,0.1);">
+        <div class="call-opt-icon" style="background:rgba(249,168,37,0.2);">⏰</div>
+        <div class="call-opt-text">
+          <div class="co-label">खुलने का समय</div>
+          <div class="co-value">☀️ 12–3 बजे | 🌙 6–8 बजे</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🏥 मॉडर्न डायग्नोस्टिक सेन्टर एवं अग्रवाल मेडिकल हॉल</div>
+  <p>📍 पुलिस कन्ट्रोल रूम के सामने, चिनिया मोड़, गढ़वा, झारखंड</p>
+  <p>📞 <strong style="color:var(--gold);">8709503908</strong> | 🩸 डॉ. लाल पैथ लैब्स — अधिकृत कलेक्शन सेन्टर</p>
+  <div class="ft-links">
+    <a href="#home">होम</a>
+    <a href="#doctors">डॉक्टर</a>
+    <a href="#tests">जाँच</a>
+    <a href="#gallery">गैलरी</a>
+    <a href="#contact">पता</a>
+    <a href="#appointment">अपॉइन्टमेन्ट</a>
+  </div>
+  <div class="footer-bottom">
+    © 2026 मॉडर्न डायग्नोस्टिक सेन्टर, गढ़वा। सर्वाधिकार सुरक्षित। | 2002 से आपकी सेवा में।
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-btns">
+  <a href="https://wa.me/918709503908?text=नमस्ते, मुझे जाँच बुक करनी है।" class="fab fab-wa" target="_blank" title="WhatsApp">💬</a>
+  <a href="tel:8709503908" class="fab fab-call" title="कॉल करें">📞</a>
+</div>
+
+<script>
+// ===== SCROLL ANIMATIONS =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold:0.12});
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// ===== GALLERY FILTER =====
+function filterGallery(type, btn) {
+  document.querySelectorAll('.gtab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#galleryGrid .gallery-item').forEach(item => {
+    if(type === 'all' || item.dataset.type === type) {
+      item.style.display = '';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+// ===== LIGHTBOX =====
+let currentLbIdx = 0;
+let lbItems = [];
+
+function buildLbItems() {
+  lbItems = [];
+  document.querySelectorAll('#galleryGrid .gallery-item[data-type="photo"]').forEach((item, i) => {
+    const img = item.querySelector('img');
+    if(img && img.src && !img.src.includes('PLACEHOLDER')) lbItems.push({type:'photo', src:img.src});
+    else lbItems.push({type:'placeholder', label: item.querySelector('.gallery-label')?.textContent || 'तस्वीर'});
+  });
+}
+
+function openLightbox(idx) {
+  buildLbItems();
+  currentLbIdx = idx;
+  showLbItem();
+  document.getElementById('lightbox').classList.add('open');
+}
+
+function showLbItem() {
+  const item = lbItems[currentLbIdx];
+  const c = document.getElementById('lbContent');
+  if(!item) {c.innerHTML='';return;}
+  if(item.type === 'photo') {
+    c.innerHTML = `<img src="${item.src}" alt="gallery">`;
+  } else {
+    c.innerHTML = `<div style="background:#1a1a1a;border-radius:12px;padding:60px 40px;text-align:center;color:white;font-family:'Tiro Devanagari Hindi',serif;font-size:18px;">${item.label || '📸 तस्वीर'}</div>`;
+  }
+}
+
+function openVideoLightbox(id) {
+  document.getElementById('lightbox').classList.add('open');
+  document.getElementById('lbContent').innerHTML = `<div style="background:#1a1a1a;border-radius:12px;padding:60px 40px;text-align:center;color:white;font-family:'Tiro Devanagari Hindi',serif;"><div style="font-size:60px;margin-bottom:16px;">🎥</div><div style="font-size:18px;">वीडियो लोड हो रहा है...<br><br>📹 यह वीडियो अपलोड सेक्शन से जोड़ें</div></div>`;
+}
+
+function closeLightbox(e) {
+  if(!e || e.target.id === 'lightbox' || e.target.classList.contains('lb-close')) {
+    document.getElementById('lightbox').classList.remove('open');
+    document.getElementById('lbContent').innerHTML = '';
+  }
+}
+function navLightbox(dir) {
+  currentLbIdx = (currentLbIdx + dir + lbItems.length) % lbItems.length;
+  showLbItem();
+}
+
+
+function addGalleryItem(src, isVideo, name) {
+  const grid = document.getElementById('galleryGrid');
+  const div = document.createElement('div');
+  div.className = 'gallery-item fade-up visible';
+  div.dataset.type = isVideo ? 'video' : 'photo';
+  const label = name.replace(/\.[^.]+$/, '').replace(/_/g, ' ');
+  if(isVideo) {
+    div.innerHTML = `<video src="${src}" style="width:100%;height:100%;object-fit:cover;" preload="metadata"></video>
+      <div class="play-btn" onclick="playVideo(this, '${src}')">▶</div>
+      <div class="gallery-overlay"><div class="gallery-label">🎥 ${label}</div></div>`;
+    div.onclick = function() { openVideoSrc(src, label); };
+  } else {
+    const idx = lbItems.length;
+    lbItems.push({type:'photo', src});
+    div.innerHTML = `<img src="${src}" alt="${label}" style="width:100%;height:100%;object-fit:cover;">
+      <div class="gallery-overlay"><div class="gallery-label">📸 ${label}</div></div>`;
+    div.onclick = function() { openLightbox(idx); };
+  }
+  grid.appendChild(div);
+  observer.observe(div);
+}
+
+function openVideoSrc(src, label) {
+  document.getElementById('lightbox').classList.add('open');
+  document.getElementById('lbContent').innerHTML = `<video src="${src}" controls autoplay style="max-width:90vw;max-height:85vh;border-radius:12px;"></video>`;
+}
+
+// ===== FORM SUBMIT =====
+function submitForm() {
+  const name = document.getElementById('fName').value.trim();
+  const phone = document.getElementById('fPhone').value.trim();
+  const test = document.getElementById('fTest').value;
+  if(!name || !phone) {
+    alert('कृपया नाम और मोबाइल नम्बर भरें।');
+    return;
+  }
+  const msg = encodeURIComponent(`नमस्ते! मेरा नाम ${name} है। मोबाइल: ${phone}। जाँच: ${test || 'जाँच'}। संदेश: ${document.getElementById('fMsg').value || 'कोई नहीं'}`);
+  window.open(`https://wa.me/918709503908?text=${msg}`, '_blank');
+  document.getElementById('successMsg').style.display = 'block';
+}
+
+// ===== NAV ACTIVE =====
+window.addEventListener('scroll', () => {
+  const sections = document.querySelectorAll('section[id]');
+  let cur = '';
+  sections.forEach(s => { if(window.scrollY >= s.offsetTop - 100) cur = s.id; });
+  document.querySelectorAll('nav a').forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+  });
+});
+</script>
+</body>
+</html>
